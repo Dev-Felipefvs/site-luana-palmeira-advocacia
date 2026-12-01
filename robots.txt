@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dev-felipefvs.github.io/site-luana-palmeira-advocacia/sitemap.xml
